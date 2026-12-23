@@ -19,7 +19,8 @@ it when the two disagree.
    search helps only if the levels still mean what they say.
 4. Write down what will be true when the task is done and the command that will show it. A request names a deliverable,
    and the outcome behind it usually carries a requirement or two that the request left out.
-5. Read the model and the usage window before you write a plan, and again at each commit (`limits.md`).
+5. Read the model and both usage windows before you offer or write a plan, and again at each commit
+   (`limits.md`).
 
 ## Where the usual move is wrong
 
